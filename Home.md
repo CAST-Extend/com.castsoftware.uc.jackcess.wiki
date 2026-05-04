@@ -140,6 +140,8 @@ none defined, but the set of SQL injection rules will be further **enabled** tha
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
+- ****remove Column's methods****: the Column interface is purely a column definition/schema descriptor — it describes the structure of a column within a Table, not the data inside it.
+-**** add the CRUD methods on the Table interface**** : Object[] addRow(Object... row), <M extends Map<String,Object>> M addRowFromMap(M row), Iterator<Row> iterator(),  Row getNextRow(), Row getNextRow(Collection<String> columnNames), int getRowCount(), Row updateRow(Row row) ,...
 - Extend the coverage: define more methods for SQL injection flaw search, if needed.      
 - Add Java parametrization rules, to create ensured C/S links.    
 
